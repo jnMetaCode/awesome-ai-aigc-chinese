@@ -184,9 +184,16 @@ awesome-ai-aigc-chinese/
 ## 📞 联系方式
 
 ### 🔗 项目链接
-- **GitHub仓库**：[awesome-ai-aigc-chinese](https://github.com/your-username/awesome-ai-aigc-chinese)
+- **GitHub仓库**：[awesome-ai-aigc-chinese](https://github.com/jnMetaCode/awesome-ai-aigc-chinese)
 - **主要文档**：[README.md](README.md)
 - **贡献指南**：[CONTRIBUTING.md](CONTRIBUTING.md)
+- **快速指南**：[docs/quick-start.md](docs/quick-start.md)
+- **常见问题**：[docs/faq.md](docs/faq.md)
+
+### 📧 联系方式
+- **邮箱**：contact@jnmetacode.com
+- **GitHub Issues**：[问题报告](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/issues)
+- **GitHub Discussions**：[社区讨论](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/discussions)
 
 ### 💬 交流渠道
 - **GitHub Issues**：问题报告和功能建议

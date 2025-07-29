@@ -51,7 +51,7 @@
 ### Q: 链接打不开怎么办？
 **A**: 可能的原因和解决方案：
 - 🌐 **网络问题**：检查网络连接，尝试使用VPN
-- 🔗 **链接失效**：请[提交Issue](https://github.com/your-username/awesome-ai-aigc-chinese/issues)报告
+- 🔗 **链接失效**：请[提交Issue](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/issues)报告
 - 🚫 **访问限制**：某些地区可能无法访问GitHub
 - 🔄 **项目迁移**：项目可能已迁移到新地址
 
@@ -230,9 +230,9 @@
 
 如果以上FAQ没有解答您的问题，欢迎：
 
-- 📋 [提交Issue](https://github.com/your-username/awesome-ai-aigc-chinese/issues) - 报告问题或提问
-- 💬 [参与讨论](https://github.com/your-username/awesome-ai-aigc-chinese/discussions) - 与社区交流
-- 📧 [邮件联系](mailto:your-email@example.com) - 直接联系维护者
+- 📋 [提交Issue](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/issues) - 报告问题或提问
+- 💬 [参与讨论](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/discussions) - 与社区交流
+- 📧 [邮件联系](mailto:contact@jnmetacode.com) - 直接联系维护者
 
 我们会尽快回复并持续完善这个FAQ文档！
 

@@ -17,12 +17,12 @@
 1. **Fork 项目**
    ```bash
    # 点击右上角的 Fork 按钮，或使用 GitHub CLI
-   gh repo fork your-username/awesome-ai-aigc-chinese
+   gh repo fork jnMetaCode/awesome-ai-aigc-chinese
    ```
 
 2. **克隆到本地**
    ```bash
-   git clone https://github.com/your-username/awesome-ai-aigc-chinese.git
+   git clone https://github.com/jnMetaCode/awesome-ai-aigc-chinese.git
    cd awesome-ai-aigc-chinese
    ```
 
@@ -229,9 +229,9 @@
 
 如果您有任何问题或需要帮助：
 
-- 📧 **Email**: [your-email@example.com]
-- 💬 **Discussions**: [GitHub Discussions](https://github.com/your-username/awesome-ai-aigc-chinese/discussions)
-- 📋 **Issues**: [GitHub Issues](https://github.com/your-username/awesome-ai-aigc-chinese/issues)
+- 📧 **Email**: [contact@jnmetacode.com]
+- 💬 **Discussions**: [GitHub Discussions](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/discussions)
+- 📋 **Issues**: [GitHub Issues](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/issues)
 
 ## 📜 行为准则
 

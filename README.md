@@ -58,7 +58,7 @@
 - 📖 **详细文档**：每个资源都有详细的中文说明
 
 ### 🏆 统计信息
-- 🎯 **收录项目**: 150+ 优质AI项目
+- 🎯 **收录项目**: 200+ 优质AI项目
 - 🏷️ **覆盖领域**: 15+ AI专业领域
 - 🌍 **语言支持**: 完整中文化
 - ⭐ **更新频率**: 每月更新
@@ -422,7 +422,7 @@
 
 ### 问题报告
 如果您发现链接失效、描述错误或有建议，请：
-- 📋 创建 [Issue](https://github.com/your-username/awesome-ai-aigc-chinese/issues)
+- 📋 创建 [Issue](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/issues)
 - 🏷️ 添加相应标签（bug/enhancement/question）
 - 📝 详细描述问题或建议
 
@@ -433,9 +433,9 @@
 如果这个项目对您有帮助，请给我们一个 ⭐！
 
 ### 分享项目
-- 🐦 [在Twitter上分享](https://twitter.com/intent/tweet?text=Awesome%20AI%20%26%20AIGC%20%E4%B8%AD%E6%96%87%E7%89%88%20-%20%E7%B2%BE%E5%BF%83%E6%95%B4%E7%90%86%E7%9A%84AI%E5%92%8CAIGC%E8%B5%84%E6%BA%90%E6%B8%85%E5%8D%95&url=https://github.com/your-username/awesome-ai-aigc-chinese)
-- 📘 [在Facebook上分享](https://www.facebook.com/sharer/sharer.php?u=https://github.com/your-username/awesome-ai-aigc-chinese)
-- 💼 [在LinkedIn上分享](https://www.linkedin.com/sharing/share-offsite/?url=https://github.com/your-username/awesome-ai-aigc-chinese)
+- 🐦 [在Twitter上分享](https://twitter.com/intent/tweet?text=Awesome%20AI%20%26%20AIGC%20%E4%B8%AD%E6%96%87%E7%89%88%20-%20%E7%B2%BE%E5%BF%83%E6%95%B4%E7%90%86%E7%9A%84AI%E5%92%8CAIGC%E8%B5%84%E6%BA%90%E6%B8%85%E5%8D%95&url=https://github.com/jnMetaCode/awesome-ai-aigc-chinese)
+- 📘 [在Facebook上分享](https://www.facebook.com/sharer/sharer.php?u=https://github.com/jnMetaCode/awesome-ai-aigc-chinese)
+- 💼 [在LinkedIn上分享](https://www.linkedin.com/sharing/share-offsite/?url=https://github.com/jnMetaCode/awesome-ai-aigc-chinese)
 
 ---
 
@@ -452,13 +452,13 @@
 
 ## 📊 项目统计
 
-![GitHub stars](https://img.shields.io/github/stars/your-username/awesome-ai-aigc-chinese?style=social)
-![GitHub forks](https://img.shields.io/github/forks/your-username/awesome-ai-aigc-chinese?style=social)
-![GitHub watchers](https://img.shields.io/github/watchers/your-username/awesome-ai-aigc-chinese?style=social)
+![GitHub stars](https://img.shields.io/github/stars/jnMetaCode/awesome-ai-aigc-chinese?style=social)
+![GitHub forks](https://img.shields.io/github/forks/jnMetaCode/awesome-ai-aigc-chinese?style=social)
+![GitHub watchers](https://img.shields.io/github/watchers/jnMetaCode/awesome-ai-aigc-chinese?style=social)
 
-![GitHub issues](https://img.shields.io/github/issues/your-username/awesome-ai-aigc-chinese)
-![GitHub pull requests](https://img.shields.io/github/issues-pr/your-username/awesome-ai-aigc-chinese)
-![GitHub last commit](https://img.shields.io/github/last-commit/your-username/awesome-ai-aigc-chinese)
+![GitHub issues](https://img.shields.io/github/issues/jnMetaCode/awesome-ai-aigc-chinese)
+![GitHub pull requests](https://img.shields.io/github/issues-pr/jnMetaCode/awesome-ai-aigc-chinese)
+![GitHub last commit](https://img.shields.io/github/last-commit/jnMetaCode/awesome-ai-aigc-chinese)
 
 ---
 
@@ -470,6 +470,6 @@
 		<sub>💝 如果这个列表对您有帮助，请给个 ⭐ 支持！</sub>
 	</p>
 	<p>
-		<sub>📧 有问题或建议？欢迎提交 <a href="https://github.com/your-username/awesome-ai-aigc-chinese/issues">Issue</a></sub>
+		<sub>📧 有问题或建议？欢迎提交 <a href="https://github.com/jnMetaCode/awesome-ai-aigc-chinese/issues">Issue</a></sub>
 	</p>
 </div> 

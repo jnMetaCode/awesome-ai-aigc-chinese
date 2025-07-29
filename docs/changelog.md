@@ -148,9 +148,17 @@
 ## 🤝 贡献记录
 
 ### 🏆 核心贡献者
-- 👨‍💻 **维护者**: [your-username] - 项目创建和维护
-- 📝 **文档**: [contributor1] - 文档编写和翻译
-- 🔍 **内容**: [contributor2] - 项目收集和整理
+- [@jnMetaCode](https://github.com/jnMetaCode) - 项目创建者和主要维护者
+
+### 🤝 特别感谢
+感谢所有为项目做出贡献的朋友们！
+
+---
+
+<div align="center">
+  <p>📜 <strong>完整的更新历史记录</strong></p>
+  <p>持续关注项目发展，了解最新变化</p>
+</div>
 
 ### 📊 贡献统计
 - 📝 **提交次数**: 50+

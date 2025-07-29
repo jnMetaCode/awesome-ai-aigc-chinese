@@ -154,9 +154,9 @@ Python + 机器学习
 
 ### 📝 提交建议
 如果您发现了优秀的AI资源：
-1. 📋 创建 [Issue](https://github.com/your-username/awesome-ai-aigc-chinese/issues)
-2. 🔀 提交 [Pull Request](https://github.com/your-username/awesome-ai-aigc-chinese/pulls)
-3. 💬 参与 [讨论](https://github.com/your-username/awesome-ai-aigc-chinese/discussions)
+1. 📋 创建 [Issue](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/issues)
+2. 🔀 提交 [Pull Request](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/pulls)
+3. 💬 参与 [讨论](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/discussions)
 
 ### 🔧 改进项目
 - 🐛 报告错误链接
@@ -174,9 +174,9 @@ Python + 机器学习
 - ⚖️ [许可证](../LICENSE)
 
 ### 💬 联系方式
-- 📧 邮件咨询: [your-email@example.com]
-- 💬 GitHub讨论: [Discussions](https://github.com/your-username/awesome-ai-aigc-chinese/discussions)
-- 📋 问题报告: [Issues](https://github.com/your-username/awesome-ai-aigc-chinese/issues)
+- 📧 邮件咨询: [contact@jnmetacode.com]
+- 💬 GitHub讨论: [Discussions](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/discussions)
+- 📋 问题报告: [Issues](https://github.com/jnMetaCode/awesome-ai-aigc-chinese/issues)
 
 ---
 

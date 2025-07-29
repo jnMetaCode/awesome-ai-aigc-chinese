@@ -1,0 +1,47 @@
+name: 🔗 链接检查
+
+on:
+  schedule:
+    # 每周一早上8点检查一次
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+    # 允许手动触发
+  pull_request:
+    # PR时检查
+    paths:
+      - 'README.md'
+      - 'docs/**'
+      - 'CONTRIBUTING.md'
+
+jobs:
+  link-check:
+    runs-on: ubuntu-latest
+    name: 检查文档中的链接
+    steps:
+      - name: 📥 检出代码
+        uses: actions/checkout@v4
+
+      - name: 🔍 检查README链接
+        uses: gaurav-nelson/github-action-markdown-link-check@v1
+        with:
+          use-quiet-mode: 'yes'
+          use-verbose-mode: 'yes'
+          config-file: '.github/workflows/link-check-config.json'
+          folder-path: '.'
+
+  report-results:
+    runs-on: ubuntu-latest
+    needs: link-check
+    if: failure()
+    steps:
+      - name: 📝 创建Issue报告失效链接
+        uses: actions/github-script@v7
+        with:
+          script: |
+            github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: '🔗 发现失效链接',
+              body: '自动检查发现了失效的链接，请查看Actions日志了解详情。',
+              labels: ['bug', 'link-check']
+            }); 
