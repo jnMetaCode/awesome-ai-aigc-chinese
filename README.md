@@ -176,6 +176,7 @@
 - [Firebase Genkit](https://github.com/xavidop/awesome-firebase-genkit#readme) - 构建AI应用的开源框架
 - [LangChain](https://github.com/kyrolabs/awesome-langchain#readme) - 大语言模型应用开发框架
 - [Hugging Face](https://github.com/huggingface/transformers#readme) - 机器学习模型中心
+- [MCPX](https://github.com/opentokenz/mcpx) - opentokenz 维护的本地 MCP Runtime，通过 Streamable HTTP 为兼容客户端提供项目文件与命令工具；附 [第三方 Windows 实践](https://anagnoraxis.com/builds/mcpx-web-local-windows/)，介绍最小权限与回读验收，兼容性以客户端当前权限为准。
 
 ### AI编程助手
 - [Claude Code](https://github.com/hesreallyhim/awesome-claude-code#readme) - Anthropic的AI编程助手
