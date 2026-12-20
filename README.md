@@ -361,6 +361,7 @@
 - [机器学习课程](https://github.com/josephmisiti/awesome-machine-learning#readme) - 在线ML课程
 - [深度学习教程](https://github.com/ChristosChristofidis/awesome-deep-learning#readme) - DL学习资源
 - [AI学习路径](https://github.com/microsoft/AI-For-Beginners#readme) - AI初学者指南
+- [用一张商品照片验证 AI 海报流程（中文）](https://github.com/AceDataCloud/Docs/blob/main/zh-Hans/use-cases/branded-ai-studio-poster-workflow.mdx) - 从参考图到竖版菜单海报，检查产品外观、店名、价格区和成品下载。
 
 ### 学术资源
 - [我们爱的论文](https://github.com/papers-we-love/papers-we-love#readme) - 优秀计算机科学论文
