@@ -126,6 +126,7 @@
 - [Whisper](https://github.com/sindresorhus/awesome-whisper#readme) - OpenAI语音识别系统
 - [语音合成](https://github.com/zzw922cn/awesome-speech-recognition-speech-synthesis-papers#readme) - 语音合成技术论文
 - [语音识别](https://github.com/StuartMesham/awesome-automatic-speech-recognition#readme) - 自动语音识别技术
+- [ReMynd](https://remyndai.com) - macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ---
 
