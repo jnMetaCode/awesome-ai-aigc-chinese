@@ -181,6 +181,7 @@
 - [Claude Code](https://github.com/hesreallyhim/awesome-claude-code#readme) - Anthropic的AI编程助手
 - [GitHub Copilot](https://github.com/features/copilot) - GitHub的AI编程助手
 - [AI代码补全](https://github.com/tabnine/tabnine-vscode#readme) - 各种AI代码补全工具
+- [DSH Explore](https://github.com/beacon-ai-labs/dsh-explore) - 在 DeepSeek Harness 对话中查找互动作品，在侧栏试玩并从支持改编的作品起草带署名的提示词
 
 ### 模型部署与服务
 - [模型服务](https://github.com/EthicalML/awesome-production-machine-learning#readme) - 生产环境ML部署
